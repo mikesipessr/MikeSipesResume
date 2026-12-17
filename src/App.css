@@ -667,6 +667,29 @@
   color: var(--text);
 }
 
+.independent-intro {
+  margin-bottom: 20px;
+  line-height: 1.7;
+  color: var(--text);
+}
+
+.independent-intro a,
+.innovation-item h3 a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.innovation-item h3 a {
+  color: inherit;
+}
+
+.independent-intro a:hover,
+.innovation-item h3 a:hover {
+  color: var(--accent);
+}
+
 /* ==================== STRENGTHS ==================== */
 .strengths-list {
   display: grid;

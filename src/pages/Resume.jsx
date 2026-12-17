@@ -117,6 +117,40 @@ const innovations = [
   },
 ]
 
+// Apps and games built on my own time and published as Nerd Driven.
+const independentWork = [
+  {
+    title: 'Nerd Driven',
+    href: 'https://nerddriven.dev',
+    description: 'My independent studio: iPhone apps and games built private by design, with on-device AI.',
+  },
+  {
+    title: 'Basketful',
+    href: 'https://nerddriven.dev/basketful',
+    description: 'A shared family grocery list for iPhone, iPad, and Apple Watch that sorts items into aisles and syncs over iCloud.',
+  },
+  {
+    title: 'Cubbyhole',
+    href: 'https://nerddriven.dev/cubbyhole',
+    description: 'A private memory app for iPhone and iPad that answers questions from your own notes using an on-device knowledge graph.',
+  },
+  {
+    title: 'Wispscan',
+    href: 'https://nerddriven.dev/wispscan',
+    description: 'A LiDAR ghost-hunting app for iPhone Pro, built on real sensor readings and on-device vision. For entertainment.',
+  },
+  {
+    title: 'Janitor of the Galaxy',
+    href: 'https://nerddriven.dev/janitor',
+    description: 'An 8-bit comedy platformer for iPhone and iPad, with a companion game on Apple Watch.',
+  },
+  {
+    title: 'Help Desk of Doom',
+    href: 'https://nerddriven.dev/helpdesk',
+    description: 'A point-and-click comedy adventure for iPhone about the I.T. guy in a villain\'s volcano lair.',
+  },
+]
+
 const strengths = [
   'Deep expertise in healthcare systems, clinical workflows, and regulated environments',
   'Strong background in startup and high-growth environments',
@@ -317,6 +351,26 @@ export default function Resume() {
               <div key={i} className="innovation-item">
                 <span className="card-index" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
                 <h3>{item.title}</h3>
+                <p>{item.description}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="section reveal" id="apps" aria-labelledby="apps-title">
+          <h2 className="section-title" id="apps-title">Independent Apps & Games</h2>
+          <p className="independent-intro">
+            Outside of my day job I design, build, and ship iOS apps and games as{' '}
+            <a href="https://nerddriven.dev">Nerd Driven</a>, and write about how they work on the{' '}
+            <a href="https://nerddriven.dev/blog">Nerd Driven blog</a>. All five are in public beta on TestFlight.
+          </p>
+          <div className="innovation-grid">
+            {independentWork.map((item, i) => (
+              <div key={item.href} className="innovation-item">
+                <span className="card-index" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                <h3>
+                  <a href={item.href}>{item.title}</a>
+                </h3>
                 <p>{item.description}</p>
               </div>
             ))}
