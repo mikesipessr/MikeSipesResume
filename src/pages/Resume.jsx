@@ -120,11 +120,6 @@ const innovations = [
 // Apps and games built on my own time and published as Nerd Driven.
 const independentWork = [
   {
-    title: 'Nerd Driven',
-    href: 'https://nerddriven.dev',
-    description: 'My independent studio: iPhone apps and games built private by design, with on-device AI.',
-  },
-  {
     title: 'Basketful',
     href: 'https://nerddriven.dev/basketful',
     description: 'A shared family grocery list for iPhone, iPad, and Apple Watch that sorts items into aisles and syncs over iCloud.',
@@ -148,6 +143,11 @@ const independentWork = [
     title: 'Help Desk of Doom',
     href: 'https://nerddriven.dev/helpdesk',
     description: 'A point-and-click comedy adventure for iPhone about the I.T. guy in a villain\'s volcano lair.',
+  },
+  {
+    title: 'Six Till Sunrise',
+    href: 'https://nerddriven.dev/sixtillsunrise',
+    description: 'A 16-bit survival game for iPhone and iPad, designed by my 10-year-old grandson Wesley: hold off very silly monsters from midnight to six.',
   },
 ]
 
@@ -361,8 +361,8 @@ export default function Resume() {
           <h2 className="section-title" id="apps-title">Independent Apps & Games</h2>
           <p className="independent-intro">
             Outside of my day job I design, build, and ship iOS apps and games as{' '}
-            <a href="https://nerddriven.dev">Nerd Driven</a>, and write about how they work on the{' '}
-            <a href="https://nerddriven.dev/blog">Nerd Driven blog</a>. All five are in public beta on TestFlight.
+            <a href="https://nerddriven.dev">Nerd Driven</a>, my independent studio, and write about how they work on the{' '}
+            <a href="https://nerddriven.dev/blog">Nerd Driven blog</a>. All six are in public beta on TestFlight.
           </p>
           <div className="innovation-grid">
             {independentWork.map((item, i) => (
