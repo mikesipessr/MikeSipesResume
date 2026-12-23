@@ -149,6 +149,11 @@ const independentWork = [
     href: 'https://nerddriven.dev/sixtillsunrise',
     description: 'A 16-bit survival game for iPhone and iPad, designed by my 10-year-old grandson Wesley: hold off very silly monsters from midnight to six.',
   },
+  {
+    title: 'Per My Last Order',
+    href: 'https://nerddriven.dev/permylastorder',
+    description: 'A cozy truck-packing puzzle for iPhone and iPad, built in Godot: an eagle in a blazer buys for a casino resort that changes its theme every week, and you load the truck.',
+  },
 ]
 
 const strengths = [
@@ -362,9 +367,9 @@ export default function Resume() {
           <p className="independent-intro">
             Outside of my day job I design, build, and ship iOS apps and games as{' '}
             <a href="https://nerddriven.dev">Nerd Driven</a>, my independent studio, and write about how they work on the{' '}
-            <a href="https://nerddriven.dev/blog">Nerd Driven blog</a>. All six are in public beta on TestFlight.
+            <a href="https://nerddriven.dev/blog">Nerd Driven blog</a>. All seven are in public beta on TestFlight.
           </p>
-          <div className="innovation-grid">
+          <div className="innovation-grid apps-grid">
             {independentWork.map((item, i) => (
               <div key={item.href} className="innovation-item">
                 <span className="card-index" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>

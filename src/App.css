@@ -640,6 +640,11 @@
   gap: 16px;
 }
 
+/* A card left alone on the last row of the apps grid takes the whole row. */
+.apps-grid > .innovation-item:last-child:nth-child(3n + 1) {
+  grid-column: 1 / -1;
+}
+
 .innovation-item {
   background: var(--bg-subtle);
   border: 1px solid var(--border-light);
